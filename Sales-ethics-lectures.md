@@ -16,14 +16,52 @@
     2.3. Objections
 
 
-Non-compulsion condition
+3. Non-compulsion condition
+
+    3.1 Coercion: the easy cases
+
+    3.2 Absence of alternatives
+
+        Actual absence: 
+
+            Monopolies/ monopsonies
+
+            Necessarily problematic?       
+
+        Perceived absence via misinformation: 
+
+            Concealment of nature of interaction
+
+            Presence of obligations
+
+        
 
 
 
-Rationality condition
+4. Rationality condition
 
+    Necessary conditions of rational judgments
+    
+        Emotional control
+
+        Control over desires
+
+    Violations of rationality condition
+
+        Flattery
+
+        Personal weakness
+
+    
+    General principle
 
 Carson's objections
+
+    Are Holley's requirements too demanding?
+
+Ought implies can
+
+
 
 
 

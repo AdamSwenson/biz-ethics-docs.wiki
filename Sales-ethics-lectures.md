@@ -18,27 +18,33 @@
 
 3. Non-compulsion condition
 
-    3.1 Coercion: the easy cases
+    Principle: Non-compulsion requirement is satisfied only if the buyer has and perceives themselves as having a sufficient number of alternatives.
 
-    3.2 Absence of alternatives
+    3.1 Actual absence of alternatives
 
-        Actual absence: 
+        Coercion
 
-            Monopolies/ monopsonies
+        Monopolies/ monopsonies
 
-            Necessarily problematic?       
+        Necessarily problematic?       
 
-        Perceived absence via misinformation: 
+    3.2 Perceived absence of alternatives
 
-            Concealment of nature of interaction
+        Via misinformation intended to limit buyer's range of choices
+ 
+              Concealment of nature of interaction
 
-            Presence of obligations
+              False sense of obligation
+
+              False sense of having committed to buy
 
         
 
 
 
 4. Rationality condition
+
+    Am I my buyer's keeper?
 
     Necessary conditions of rational judgments
     
@@ -54,6 +60,10 @@
 
     
     General principle
+        Rejects: Unreasonable to expect someone could resist
+        
+        Stakes matter
+
 
 Carson's objections
 
